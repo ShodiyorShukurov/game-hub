@@ -1,8 +1,22 @@
-# React + Vite
+# GameHub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A game discovery app — browse video games, filter by genre, and explore details in a responsive grid.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Game grid with cards, cropped images, and skeleton loading states
+- Genre sidebar for filtering
+- Server-state management with TanStack Query (caching, background refetch)
+- Dark/light theme with Chakra UI
+- Smooth UI animations with Framer Motion
+
+## Tech Stack
+
+React · Chakra UI · TanStack Query · React Router · Axios · Framer Motion
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
